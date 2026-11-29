@@ -1,0 +1,2 @@
+.portfolio-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.portfolio-list img { width: 360px; }
