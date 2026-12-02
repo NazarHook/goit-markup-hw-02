@@ -1,3 +1,27 @@
-.team { background: #f4f4fd; }
-.team-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-.team-list li { background: #fff; text-align: center; }
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.team-card {
+  overflow: hidden;
+  border-radius: 0 0 4px 4px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 1px rgb(46 47 66 / 8%), 0 1px 6px rgb(46 47 66 / 8%);
+  text-align: center;
+}
+
+.team-card img {
+  width: 264px;
+  height: 260px;
+  object-fit: cover;
+}
+
+.team-card-content {
+  padding: 32px 16px;
+}

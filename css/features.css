@@ -1,3 +1,25 @@
-.features, .team, .portfolio { padding: 80px 24px; }
-.features-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-.feature-title { color: #2e2f42; font-size: 20px; line-height: 1.2; }
+.features-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.feature-title,
+.team-name,
+.portfolio-title {
+  margin-bottom: 8px;
+  color: #2e2f42;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+.feature-text,
+.team-role,
+.portfolio-category {
+  color: #434455;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
