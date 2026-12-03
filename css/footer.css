@@ -1,13 +1,11 @@
 .page-footer {
-  padding: 100px 0;
   color: #f4f4fd;
   background-color: #2e2f42;
 }
 
 .footer-logo {
-  display: inline-block;
-  margin-bottom: 16px;
   color: #f4f4fd;
+  line-height: 1.33;
 }
 
 .footer-logo:hover span,
@@ -16,7 +14,6 @@
 }
 
 .footer-text {
-  max-width: 264px;
   color: #f4f4fd;
   font-size: 16px;
   line-height: 1.5;

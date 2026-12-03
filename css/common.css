@@ -1,5 +1,3 @@
-@import url("https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css");
-
 :root {
   color-scheme: light;
 }
@@ -41,19 +39,7 @@ button {
   font: inherit;
 }
 
-.container {
-  width: 100%;
-  max-width: 1158px;
-  margin: 0 auto;
-  padding: 0 15px;
-}
-
-.section {
-  padding: 120px 0;
-}
-
 .section-title {
-  margin-bottom: 72px;
   color: #2e2f42;
   font-size: 36px;
   font-weight: 700;
